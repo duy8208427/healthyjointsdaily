@@ -7,7 +7,10 @@
 - [Home](https://healthyjointsdaily.vercel.app/): Free 7 Gentle Morning Moves guide, joint-friendly habits, and everyday tips for adults over 45
 - [Joint Genesis Review](https://healthyjointsdaily.vercel.app/joint-genesis-review): Honest look at the Joint Genesis supplement label, ingredients, and what independent health sources say
 - [Joint Genesis Ingredients](https://healthyjointsdaily.vercel.app/joint-genesis-ingredients): Each ingredient explained in plain English, with sources and safety notes
+- [Grocery list](https://healthyjointsdaily.vercel.app/grocery): Free 7-day joint-friendly grocery list (educational, not medical advice)
 - [About](https://healthyjointsdaily.vercel.app/about): Who runs this site and why
+- [Affiliate disclosure](https://healthyjointsdaily.vercel.app/disclosure): How affiliate links work on this site
+- [Privacy](https://healthyjointsdaily.vercel.app/privacy): What information the site collects
 
 ## Important Notes
 

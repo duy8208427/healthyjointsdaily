@@ -31,5 +31,15 @@
     { "source": "/qr", "destination": "/?src=quora", "permanent": true },
     { "source": "/qr/", "destination": "/?src=quora", "permanent": true },
     { "source": "/s/:rest*", "destination": "/", "permanent": false }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+      ]
+    }
   ]
 }

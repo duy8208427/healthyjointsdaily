@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Healthy Joints Daily">
+  <rect width="32" height="32" rx="6" fill="#1f5f57"/>
+  <path fill="#f4ead4" d="M16 6c5.5 3.2 9 8.5 7.2 14.2C18.8 22.8 13 19.8 11 14.5 9.8 11 12.2 7.6 16 6z"/>
+  <path fill="#1f5f57" d="M16 8.2c.5 3.6.2 8.2-.8 12.2" stroke="#164740" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+</svg>
